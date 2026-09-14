@@ -98,14 +98,14 @@ return {
       end
 
       vim.lsp.config('clangd', {
-        cmd = { "clangd", "--clang-tidy", "--background-index", "--header-insertion=never", "--log=error" },
+        cmd = { "clangd", "--clang-tidy", "--background-index", "--header-insertion=never", "--log=error", "--malloc-trim", "--pch-storage=memory" },
         capabilities = capabilities,
         on_attach = on_attach,
         filetypes = { 'c', 'cpp' },
         init_options = {
           compilationDatabaseDirectory = "build";
           index = {
-            threads = 0;
+            threads = 8;
           };
           clang = {
             excludeArgs = {};
@@ -128,11 +128,11 @@ return {
       --  cmd = { "vscode-eslint-language-server", "--stdio" },
       --}
 
-      vim.lsp.config('clojure_lsp', {
-        capabilities = capabilities,
-        on_attach = on_attach
-      })
-      vim.lsp.enable('clojure_lsp')
+      --vim.lsp.config('clojure_lsp', {
+      --  capabilities = capabilities,
+      --  on_attach = on_attach
+      --})
+      --vim.lsp.enable('clojure_lsp')
 
     end
   },

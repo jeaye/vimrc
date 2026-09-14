@@ -1,7 +1,7 @@
 local opt = vim.opt
 
 -- Color conceal characters nicely
-opt.conceallevel = 2
+--opt.conceallevel = 2
 
 -- Improves speed of drawing and smoothness of scrolling
 opt.ttyfast = true

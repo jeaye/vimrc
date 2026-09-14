@@ -91,6 +91,9 @@ return {
       defaults = {
         prompt_prefix = " ",
         selection_caret = " ",
+        -- Previews lead to treesitter crashes, recently. I don't use the preview much, so just
+        -- disable them entirely.
+        preview = false,
         mappings = {
           i = {
             --["<c-t>"] = function(...)

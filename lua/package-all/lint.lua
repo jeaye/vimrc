@@ -18,6 +18,7 @@ return {
             else
               vim.cmd.cfirst()
             end
+            vim.cmd("normal! zz")
           end,
           desc = "First trouble/quickfix item",
         },
@@ -29,6 +30,7 @@ return {
             else
               vim.cmd.cprev()
             end
+            vim.cmd("normal! zz")
           end,
           desc = "Previous trouble/quickfix item",
         },
@@ -40,6 +42,7 @@ return {
             else
               vim.cmd.cnext()
             end
+            vim.cmd("normal! zz")
           end,
           desc = "Next trouble/quickfix item",
         },
@@ -51,6 +54,7 @@ return {
             else
               vim.cmd.clast()
             end
+            vim.cmd("normal! zz")
           end,
           desc = "Last trouble/quickfix item",
         },
